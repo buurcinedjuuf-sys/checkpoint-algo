@@ -1,0 +1,42 @@
+
+Algorithme Analyse phrase
+
+
+Variable :
+c : caractere
+nbcar : entier
+nbmots : entier
+nbvoy : entier
+
+
+début
+// initialisation des variables
+nbcar = 1
+nbmots = 1
+nbvoy = 1
+lire (c)
+tant que c != '.' faire
+
+// compter les caractéres
+nbcar <- nbcar + 1
+
+// compter les mots (chaque espace indique un nouveau)
+
+nbmots <- nbmots + 1
+
+// compter les voyelles
+si c = "a" ou c = "e" ou c = "i" ou c = "o" ou c = "u"
+ c = "A" ou c = "E" ou c = "I" ou c = "O" ou= "U" 
+ nbvoy <- nbvoy + 1
+
+ finsi
+
+ lire(c)
+ fintanque
+
+//  restitution des resultats
+ecrire("la longeur est: ", nbcar)
+ecrire("le nombre de mots est: ", nbmots)
+ecrire("le nombre de voyelles est: ", nbvoy)
+
+fin
